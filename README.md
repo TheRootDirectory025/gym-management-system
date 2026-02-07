@@ -33,7 +33,7 @@ In the first phase, the system was analyzed using **process-oriented modeling te
 - Entity Relationship Diagram (ERD)
   - Including entities such as Athlete, Coach, Membership, Invoice, Payment, and Attendance
 
-📁 Folder: `01-procedural-analysis`
+📁 Folder: `procedural-design`
 
 ---
 
@@ -56,7 +56,7 @@ Based on the analysis phase, the system was redesigned using **Object-Oriented p
   - Financial workflows
   - Attendance tracking
 
-📁 Folder: `02-oop-design`
+📁 Folder: `oop-design`
 
 ---
 
